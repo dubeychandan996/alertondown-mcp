@@ -1,0 +1,13 @@
+{
+  "name": "alertondown",
+  "version": "1.1.0",
+  "description": "Connect AlertOnDown global uptime monitoring, 5-stage HTTP waterfalls, SSL expiry, incident triage, deploy markers, and status page updates to Gemini CLI.",
+  "mcpServers": {
+    "alertondown": {
+      "httpUrl": "https://alertondown.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ALERTONDOWN_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "alertondown",
+  "version": "1.1.0",
+  "description": "Monitor global uptime, inspect 5-stage HTTP waterfalls and SSL expiry, triage downtime incidents, record deploys, and publish status page updates via AlertOnDown MCP.",
+  "author": {
+    "name": "AlertOnDown",
+    "url": "https://alertondown.com"
+  },
+  "homepage": "https://alertondown.com/docs/api",
+  "repository": "https://github.com/dubeychandan996/alertondown-mcp",
+  "license": "MIT",
+  "keywords": ["uptime", "monitoring", "mcp", "incidents", "status-page", "sre", "ssl", "devops"]
+}
