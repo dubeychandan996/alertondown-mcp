@@ -77,3 +77,5 @@ gemini extensions install https://github.com/dubeychandan996/alertondown-mcp
 - **Official GitHub Action**: [dubeychandan996/alertondown-action](https://github.com/dubeychandan996/alertondown-action)
 - **Google Antigravity Plugin**: [dubeychandan996/alertondown-antigravity-plugin](https://github.com/dubeychandan996/alertondown-antigravity-plugin)
 - **Docs**: [alertondown.com/docs/api](https://alertondown.com/docs/api)
+- **Glama Verified MCP Connector**: [glama.ai/mcp/connectors/io.github.dubeychandan996/alertondown](https://glama.ai/mcp/connectors/io.github.dubeychandan996/alertondown)
+- **skills.sh Directory**: [alertondown-monitoring](https://www.skills.sh/dubeychandan996/alertondown-mcp/alertondown-monitoring) · [alertondown-incident-triage](https://www.skills.sh/dubeychandan996/alertondown-mcp/alertondown-incident-triage)

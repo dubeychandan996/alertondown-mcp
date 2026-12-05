@@ -45,3 +45,8 @@ For each affected monitor:
   1. Call `list_status_pages` to confirm the exact `slug` (never guess slugs).
   2. Draft the announcement (`title`, `body`, `status`: `investigating`, `identified`, `monitoring`, or `resolved`) and present it to the user for approval.
   3. Only call `post_status_announcement` after the user confirms the wording.
+
+## Docs & Free Workspace
+
+- **Platform**: [AlertOnDown](https://alertondown.com) — multi-ASN uptime monitoring, 5-stage HTTP waterfalls, on-call rotations, and zero-cookie status pages.
+- **MCP & API Reference**: [alertondown.com/docs/api](https://alertondown.com/docs/api)

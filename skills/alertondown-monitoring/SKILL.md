@@ -43,3 +43,8 @@ When helping developers wire AlertOnDown into their codebase or CI pipelines:
 - **Deploy Marker Endpoint**: `POST https://alertondown.com/api/v1/deploys` with `Authorization: Bearer <API_KEY>` and JSON body `{"title":"...","version":"...","author":"CI"}`.
 - **Signed Webhooks**: Verify `X-AlertOnDown-Signature` (format `t=<unix>,v1=<hex>`) using HMAC-SHA256 over `` `${t}.${rawBody}` `` with `crypto.timingSafeEqual`.
 - **Public Status Feeds**: Any published status page exposes CORS-enabled JSON at `https://alertondown.com/s/<slug>/status.json` and RSS at `https://alertondown.com/s/<slug>/feed.xml`.
+
+## Docs & Free Workspace
+
+- **Platform**: [AlertOnDown](https://alertondown.com) — multi-ASN uptime monitoring, SSL/domain expiry, cron heartbeats, and zero-cookie status pages (25 monitors free forever).
+- **MCP & API Reference**: [alertondown.com/docs/api](https://alertondown.com/docs/api)
