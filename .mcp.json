@@ -2,10 +2,7 @@
   "mcpServers": {
     "alertondown": {
       "type": "http",
-      "url": "https://alertondown.com/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${ALERTONDOWN_API_KEY}"
-      }
+      "url": "https://alertondown.com/api/mcp"
     }
   }
 }

@@ -1,10 +1,6 @@
 ---
 name: alertondown-monitoring
-description: >-
-  Create and manage AlertOnDown uptime monitors, pause or resume checks around
-  deployments, record CI/CD deploy markers, audit SSL and domain expiration across
-  the workspace, and configure HMAC-SHA256 webhook verification. Use when setting up
-  monitors, shipping a release, or auditing uptime and SLA health.
+description: Create and manage AlertOnDown uptime monitors, pause or resume checks around deployments, record CI/CD deploy markers, audit SSL and domain expiration across the workspace, and configure HMAC-SHA256 webhook verification.
 ---
 
 # AlertOnDown Monitoring & Release Operations
@@ -43,8 +39,3 @@ When helping developers wire AlertOnDown into their codebase or CI pipelines:
 - **Deploy Marker Endpoint**: `POST https://alertondown.com/api/v1/deploys` with `Authorization: Bearer <API_KEY>` and JSON body `{"title":"...","version":"...","author":"CI"}`.
 - **Signed Webhooks**: Verify `X-AlertOnDown-Signature` (format `t=<unix>,v1=<hex>`) using HMAC-SHA256 over `` `${t}.${rawBody}` `` with `crypto.timingSafeEqual`.
 - **Public Status Feeds**: Any published status page exposes CORS-enabled JSON at `https://alertondown.com/s/<slug>/status.json` and RSS at `https://alertondown.com/s/<slug>/feed.xml`.
-
-## Docs & Free Workspace
-
-- **Platform**: [AlertOnDown](https://alertondown.com) — multi-ASN uptime monitoring, SSL/domain expiry, cron heartbeats, and zero-cookie status pages (25 monitors free forever).
-- **MCP & API Reference**: [alertondown.com/docs/api](https://alertondown.com/docs/api)

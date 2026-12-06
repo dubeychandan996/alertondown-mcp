@@ -1,7 +1,8 @@
 {
   "name": "alertondown",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Monitor global uptime, inspect 5-stage HTTP waterfalls and SSL expiry, triage downtime incidents, record deploys, and publish status page updates via AlertOnDown MCP.",
+  "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "AlertOnDown",
     "url": "https://alertondown.com"

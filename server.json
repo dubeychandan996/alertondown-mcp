@@ -3,7 +3,7 @@
   "name": "io.github.dubeychandan996/alertondown",
   "title": "AlertOnDown",
   "description": "Global uptime monitoring, 5-stage HTTP waterfalls, SSL expiry, incidents & status pages MCP.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://alertondown.com/docs/api",
   "repository": {
     "url": "https://github.com/dubeychandan996/alertondown-mcp",
@@ -24,16 +24,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://alertondown.com/api/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer token with an AlertOnDown API key (aod_mcp_* or aod_ro_*) from https://alertondown.com/integrations",
-          "isRequired": true,
-          "isSecret": true,
-          "placeholder": "Bearer aod_mcp_your_key"
-        }
-      ]
+      "url": "https://alertondown.com/api/mcp"
     }
   ]
 }
